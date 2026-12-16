@@ -4,7 +4,7 @@
 - 683 actual files enumerated across five archives.
 - 182 Markdown files extracted.
 - 78 HTML files statically inspected for title, headings, visible text and scripts.
-- 95 PDF files processed with pdftotext.
+- 95 PDF files processed with pdftotext; 75 yielded usable text and 20 are nearly textless/likely image-heavy and need OCR or visual review.
 - 39 OTHdoc text files extracted and one spreadsheet converted to text.
 - 288 logs inventoried with initial samples; original log data remains in the raw archive.
 - Original ZIP files are preserved unchanged in the offline package.
