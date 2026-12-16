@@ -32,4 +32,4 @@ Run:
 python 07_TOOLS/search_atlas.py "search phrase"
 ```
 
-The GitHub repository contains the curated documentation layer. The full offline package, including the original ZIPs and extracted corpus, is distributed separately as `EKTA_Knowledge_Atlas_v0.2.zip`.
+The GitHub repository currently contains the curated documentation layer, six initial authored volumes, the knowledge forest, and governance/QA records. The complete 211 MB offline package (raw ZIPs, extracted text, catalogs and tools) is distributed separately because the PDF source archive alone exceeds the normal single-file GitHub limit. The full offline package, including the original ZIPs and extracted corpus, is distributed separately as `EKTA_Knowledge_Atlas_v0.2.zip`.
